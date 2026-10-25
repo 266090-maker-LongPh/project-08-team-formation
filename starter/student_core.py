@@ -1,43 +1,15 @@
+
 """Graded AI core for Project 08 (Smart Team Formation Optimizer).
 
-You implement this module. It must:
-
-1. Define a representation for a team assignment (e.g. a dict mapping
-   `team_id -> list[student_id]`, or another representation you justify).
-2. Implement `objective`: the weighted sum
-
-       J = w1 * skill_imbalance + w2 * schedule_conflict
-         + w3 * role_imbalance  + w4 * team_size_penalty
-
-   from `data/config.json`. **You** design how each term is actually computed
-   from `programming`/`mathematics`/`presentation`/`preferred_role`/
-   `availability_vector` -- the config file only names the four terms, it does
-   not hand you their formulas. You also choose the weights `w1..w4`
-   (`data/scenarios.json` gives *example* weights for demos, not required
-   values); explain your choice in the report.
-3. Implement `hill_climbing`: local search over team assignments using your
-   objective, with a random-restart or steepest-ascent/first-choice strategy
-   you document.
-4. Implement `simulated_annealing`: local search that can accept a temporarily
-   worse move, with a cooling schedule you document.
-
-Use `loader.random_baseline` (infrastructure, not part of this file) as the
-naive comparison point the midterm experiment asks for.
-
-Forbidden shortcuts (do not paste or adapt any of these into this file or
-elsewhere in `starter/`):
-
-- a finished Hill Climbing or Simulated Annealing implementation copied from
-  a library, a previous course, or an AI assistant without you understanding
-  and being able to explain every line;
-- hard-coding the team assignment for `data/students_seed42.csv` instead of
-  searching;
-- calling a hosted LLM to decide the teams instead of optimizing your own
-  objective yourself.
+Implements:
+1. Objective function
+2. Hill Climbing
+3. Simulated Annealing
 """
 
 from __future__ import annotations
 
+import math
 from typing import Dict, List, Optional
 
 
@@ -47,32 +19,111 @@ def objective(
     config: dict,
     weights: Dict[str, float],
 ) -> float:
-    """Score a team assignment. Lower is better.
+    """Evaluate team formation quality. Lower cost is better."""
 
-    Parameters
-    ----------
-    teams:
-        `team_id -> list[student_id]`.
-    students_by_id:
-        `student_id -> student record` (see `loader.students_by_id`).
-    config:
-        The dict loaded by `loader.load_config` (team size bounds, roles,
-        availability slots, objective term names).
-    weights:
-        `{"w1": ..., "w2": ..., "w3": ..., "w4": ...}` matching
-        `config["objective_terms"]`, in the order skill_imbalance,
-        schedule_conflict, role_imbalance, team_size_penalty.
+    # Validate team assignments
+    if not teams or any(not ids for ids in teams.values()):
+        raise ValueError("Teams must not be empty")
 
-    Returns
-    -------
-    A single float: the weighted sum J described in the module docstring.
+    assigned = [sid for ids in teams.values() for sid in ids]
 
-    Raises
-    ------
-    NotImplementedError
-        Always, until you implement this function.
-    """
-    raise NotImplementedError("Implement the team-formation objective function for Project 08.")
+    if len(assigned) != len(set(assigned)):
+        raise ValueError("Duplicate student assignment")
+
+    if any(sid not in students_by_id for sid in assigned):
+        raise ValueError("Unknown student ID")
+
+    skill_fields = config["skill_fields"]
+    low, high = config["skill_range"]
+    min_size = config["team_size_min"]
+    max_size = config["team_size_max"]
+
+    team_skills = []
+    schedule_costs = []
+    role_costs = []
+    size_costs = []
+
+    for member_ids in teams.values():
+        members = [students_by_id[sid] for sid in member_ids]
+        n = len(members)
+
+        # 1. Skill Imbalance
+        combined_skill = sum(
+            sum(member[field] for field in skill_fields)
+            for member in members
+        ) / n
+
+        team_skills.append(combined_skill)
+
+        # 2. Schedule Conflict
+        pair_costs = []
+
+        for i in range(n):
+            for j in range(i + 1, n):
+                a = members[i]["availability_vector"]
+                b = members[j]["availability_vector"]
+
+                shared = sum(
+                    x == "1" and y == "1"
+                    for x, y in zip(a, b)
+                )
+
+                available = sum(
+                    x == "1" or y == "1"
+                    for x, y in zip(a, b)
+                )
+
+                conflict = (
+                    1 - shared / available
+                    if available else 1.0
+                )
+
+                pair_costs.append(conflict)
+
+        schedule_costs.append(
+            sum(pair_costs) / len(pair_costs)
+            if pair_costs else 1.0
+        )
+
+        # 3. Role Imbalance
+        unique_roles = len({
+            member["preferred_role"] for member in members
+        })
+
+        role_costs.append((n - unique_roles) / n)
+
+        # 4. Team Size Penalty
+        size_gap = max(min_size - n, n - max_size, 0)
+        size_costs.append(size_gap / min_size)
+
+    # Normalize Skill Imbalance
+    skill_mean = sum(team_skills) / len(team_skills)
+
+    skill_std = math.sqrt(
+        sum((value - skill_mean) ** 2 for value in team_skills)
+        / len(team_skills)
+    )
+
+    max_skill_std = len(skill_fields) * (high - low) / 2
+
+    skill_imbalance = (
+        skill_std / max_skill_std
+        if max_skill_std > 0 else 0.0
+    )
+
+    schedule_conflict = sum(schedule_costs) / len(schedule_costs)
+    role_imbalance = sum(role_costs) / len(role_costs)
+    team_size_penalty = sum(size_costs) / len(size_costs)
+
+    # Weighted Objective Function
+    J = (
+        weights["w1"] * skill_imbalance
+        + weights["w2"] * schedule_conflict
+        + weights["w3"] * role_imbalance
+        + weights["w4"] * team_size_penalty
+    )
+
+    return float(J)
 
 
 def hill_climbing(
@@ -84,39 +135,73 @@ def hill_climbing(
     max_iterations: int = 1000,
     seed: Optional[int] = None,
 ) -> Dict[str, List[str]]:
-    """Local search: repeatedly move to a strictly better neighboring team
-    assignment (by `objective`) until no such neighbor exists or
-    `max_iterations` is reached.
+    """Steepest-descent Hill Climbing using 1-for-1 swaps."""
+    import random
 
-    Parameters
-    ----------
-    students:
-        The full student list (see `loader.load_students`).
-    config, weights, team_size:
-        As in `objective`; `team_size` should respect
-        `config["team_size_min"]`/`config["team_size_max"]`.
-    initial_teams:
-        Optional starting assignment (e.g. `loader.random_baseline(...)`, or
-        the `start_assignment` fixture from `data/scenarios.json`'s
-        `P08-HC-LOCAL-OPTIMUM` scenario, to reproduce the required
-        local-optimum analysis). If `None`, generate your own starting point.
-    max_iterations:
-        Stop condition to prevent an infinite loop on a flat objective.
-    seed:
-        For any randomized choices in your neighborhood search (e.g. which
-        neighbor to try first).
+    # Validate team size
+    if not config["team_size_min"] <= team_size <= config["team_size_max"]:
+        raise ValueError("Team size is outside the allowed range")
 
-    Returns
-    -------
-    The best team assignment found, in the same `team_id -> list[student_id]`
-    shape as `initial_teams`.
+    by_id = {student["student_id"]: student for student in students}
 
-    Raises
-    ------
-    NotImplementedError
-        Always, until you implement this function.
-    """
-    raise NotImplementedError("Implement Hill Climbing team formation for Project 08.")
+    # 1. Initialize teams
+    if initial_teams is None:
+        ids = list(by_id)
+        random.Random(seed).shuffle(ids)
+
+        current = {
+            f"team_{i // team_size + 1:02d}": ids[i:i + team_size]
+            for i in range(0, len(ids), team_size)
+        }
+    else:
+        current = {
+            name: members.copy()
+            for name, members in initial_teams.items()
+        }
+
+    current_cost = objective(current, by_id, config, weights)
+    team_ids = list(current)
+
+    # 2. Search for the best improving neighbor
+    for _ in range(max_iterations):
+        best_cost = current_cost
+        best_swap = None
+
+        # Try all 1-for-1 swaps between different teams
+        for a in range(len(team_ids)):
+            for b in range(a + 1, len(team_ids)):
+                team_a = current[team_ids[a]]
+                team_b = current[team_ids[b]]
+
+                for i in range(len(team_a)):
+                    for j in range(len(team_b)):
+
+                        # Swap two students
+                        team_a[i], team_b[j] = team_b[j], team_a[i]
+
+                        # Evaluate candidate
+                        cost = objective(current, by_id, config, weights)
+
+                        # Undo swap
+                        team_a[i], team_b[j] = team_b[j], team_a[i]
+
+                        if cost < best_cost - 1e-12:
+                            best_cost = cost
+                            best_swap = (a, i, b, j)
+
+        # 3. Stop if no better neighbor exists
+        if best_swap is None:
+            break
+
+        # 4. Apply the best swap
+        a, i, b, j = best_swap
+        team_a = current[team_ids[a]]
+        team_b = current[team_ids[b]]
+
+        team_a[i], team_b[j] = team_b[j], team_a[i]
+        current_cost = best_cost
+
+    return current
 
 
 def simulated_annealing(
@@ -128,16 +213,80 @@ def simulated_annealing(
     max_iterations: int = 1000,
     seed: Optional[int] = None,
 ) -> Dict[str, List[str]]:
-    """Local search that can accept a temporarily worse neighbor according to
-    a cooling schedule you design and document (e.g. `T_k = T0 * alpha**k`),
-    to escape local optima that trap `hill_climbing` (see the
-    `P08-HC-LOCAL-OPTIMUM` scenario in `data/scenarios.json`).
+    """Minimize objective using Metropolis acceptance and geometric cooling."""
+    import random
 
-    Parameters and return value match `hill_climbing`.
+    if not config["team_size_min"] <= team_size <= config["team_size_max"]:
+        raise ValueError("Team size is outside the allowed range")
 
-    Raises
-    ------
-    NotImplementedError
-        Always, until you implement this function.
-    """
-    raise NotImplementedError("Implement Simulated Annealing team formation for Project 08.")
+    rng = random.Random(seed)
+    by_id = {student["student_id"]: student for student in students}
+
+    # 1. Initialize teams
+    if initial_teams is None:
+        ids = list(by_id)
+        rng.shuffle(ids)
+
+        current = {
+            f"team_{i // team_size + 1:02d}": ids[i:i + team_size]
+            for i in range(0, len(ids), team_size)
+        }
+    else:
+        current = {
+            name: members.copy()
+            for name, members in initial_teams.items()
+        }
+
+    current_cost = objective(current, by_id, config, weights)
+    best_cost = current_cost
+    best = {
+        name: members.copy()
+        for name, members in current.items()
+    }
+
+    team_ids = list(current)
+
+    if len(team_ids) < 2:
+        return best
+
+    # 2. Geometric cooling schedule
+    temperature = 0.05
+    cooling_rate = 0.995
+
+    for _ in range(max_iterations):
+
+        # 3. Generate a random 1-for-1 swap
+        a, b = rng.sample(team_ids, 2)
+
+        team_a = current[a]
+        team_b = current[b]
+
+        i = rng.randrange(len(team_a))
+        j = rng.randrange(len(team_b))
+
+        team_a[i], team_b[j] = team_b[j], team_a[i]
+
+        new_cost = objective(current, by_id, config, weights)
+        delta = new_cost - current_cost
+
+        # 4. Metropolis acceptance criterion
+        if delta <= 0 or rng.random() < math.exp(
+            -delta / max(temperature, 1e-12)
+        ):
+            current_cost = new_cost
+
+            # Save the best solution found
+            if current_cost < best_cost:
+                best_cost = current_cost
+                best = {
+                    name: members.copy()
+                    for name, members in current.items()
+                }
+        else:
+            # Reject candidate and undo swap
+            team_a[i], team_b[j] = team_b[j], team_a[i]
+
+        # 5. Reduce temperature
+        temperature *= cooling_rate
+
+    return best
