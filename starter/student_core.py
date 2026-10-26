@@ -134,8 +134,13 @@ def hill_climbing(
     initial_teams: Optional[Dict[str, List[str]]] = None,
     max_iterations: int = 1000,
     seed: Optional[int] = None,
+    history: Optional[List[float]] = None,
 ) -> Dict[str, List[str]]:
-    """Steepest-descent Hill Climbing using 1-for-1 swaps."""
+    """Steepest-descent Hill Climbing using 1-for-1 swaps.
+
+    If `history` is given, J of the start state and after every applied swap
+    is appended to it (for convergence plots).
+    """
     import random
 
     # Validate team size
@@ -161,6 +166,8 @@ def hill_climbing(
 
     current_cost = objective(current, by_id, config, weights)
     team_ids = list(current)
+    if history is not None:
+        history.append(current_cost)
 
     # 2. Search for the best improving neighbor
     for _ in range(max_iterations):
@@ -200,6 +207,8 @@ def hill_climbing(
 
         team_a[i], team_b[j] = team_b[j], team_a[i]
         current_cost = best_cost
+        if history is not None:
+            history.append(current_cost)
 
     return current
 
@@ -212,8 +221,15 @@ def simulated_annealing(
     initial_teams: Optional[Dict[str, List[str]]] = None,
     max_iterations: int = 1000,
     seed: Optional[int] = None,
+    history: Optional[List[float]] = None,
+    initial_temperature: float = 0.05,
+    cooling_rate: float = 0.995,
 ) -> Dict[str, List[str]]:
-    """Minimize objective using Metropolis acceptance and geometric cooling."""
+    """Minimize objective using Metropolis acceptance and geometric cooling.
+
+    Temperature follows T_k = initial_temperature * cooling_rate**k. If
+    `history` is given, the current J after every iteration is appended to it.
+    """
     import random
 
     if not config["team_size_min"] <= team_size <= config["team_size_max"]:
@@ -250,8 +266,7 @@ def simulated_annealing(
         return best
 
     # 2. Geometric cooling schedule
-    temperature = 0.05
-    cooling_rate = 0.995
+    temperature = initial_temperature
 
     for _ in range(max_iterations):
 
@@ -285,6 +300,9 @@ def simulated_annealing(
         else:
             # Reject candidate and undo swap
             team_a[i], team_b[j] = team_b[j], team_a[i]
+
+        if history is not None:
+            history.append(current_cost)
 
         # 5. Reduce temperature
         temperature *= cooling_rate
