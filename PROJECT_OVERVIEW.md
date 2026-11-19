@@ -37,16 +37,19 @@ project-08-team-formation/
 │   ├── students_seed42.csv     # 60 sinh viên giả lập
 │   └── SHA256SUMS              # Checksum để kiểm tra tái lập dữ liệu
 ├── scripts/
-│   └── generate_students.py    # Sinh dữ liệu tất định theo seed
+│   ├── generate_students.py    # Sinh dữ liệu tất định theo seed
+│   ├── run_experiments.py      # Chạy 450 lượt thực nghiệm + đường hội tụ -> scripts/results/*.json
+│   ├── plot_results.py         # Vẽ 4 biểu đồ thực nghiệm -> scripts/figures/*.png
+│   ├── results/                # Kết quả JSON đã tính sẵn
+│   └── figures/                # Biểu đồ PNG đã vẽ sẵn
 ├── starter/
 │   ├── loader.py               # Hạ tầng: đọc dữ liệu + random baseline
 │   ├── student_core.py         # ★ Lõi AI: objective, hill_climbing, simulated_annealing
 │   └── app.py                  # Giao diện Streamlit
 ├── tests/
 │   └── test_project_08_sanity.py
-├── requirements.txt            # streamlit, numpy, pandas, matplotlib, pytest (đã pin)
-├── AGENTS.md / CLAUDE.md       # Hướng dẫn cho AI coding agent
-└── project-08-team-formation/  # Virtualenv cục bộ (Python 3.13) — không phải mã nguồn
+├── requirements.txt            # streamlit, numpy, pandas, matplotlib, pytest (đã pin, Python 3.11)
+└── AGENTS.md / CLAUDE.md       # Hướng dẫn cho AI coding agent
 ```
 
 ### Phân vai các module
@@ -139,9 +142,9 @@ Kiểm tra đầu vào (nhóm rỗng, sinh viên trùng, ID lạ → `ValueError
 
 Nhận xét: trên dữ liệu đầy đủ, SA với 1000 bước **tệ hơn** HC — SA mới chỉ thử 1000 láng giềng, còn HC duyệt hàng nghìn swap mỗi vòng.
 
-### 5.1. Thí nghiệm có hệ thống (`experiments/`)
+### 5.1. Thí nghiệm có hệ thống (`scripts/`)
 
-`python experiments/run_experiments.py` (450 lần chạy, ~5 phút với 10 tiến trình) → `experiments/results/*.json`; `experiments/plot_results.py` → `experiments/figures/*.png` (đã chèn vào slide 7–10).
+`python scripts/run_experiments.py` (450 lần chạy, ~5 phút với 10 tiến trình) → `scripts/results/*.json`; `python scripts/plot_results.py` → `scripts/figures/*.png` (đã chèn vào slide 7–10 và báo cáo cuối kỳ).
 
 | Thí nghiệm | Thiết lập | Kết quả |
 |---|---|---|
@@ -164,9 +167,9 @@ Nhận xét: trên dữ liệu đầy đủ, SA với 1000 bước **tệ hơn**
 | `objective` với 4 thành phần | ✅ Đã cài đặt |
 | `hill_climbing` (swap 1-1) | ✅ Đã cài đặt (steepest-descent) |
 | `simulated_annealing` (Metropolis + làm nguội hình học) | ✅ Đã cài đặt |
-| Demo HC kẹt / SA thoát trên fixture | ✅ Có test tự động và biểu đồ hội tụ (`experiments/`) |
-| Thí nghiệm đánh đổi trọng số (`P08-WEIGHT-TRADEOFF`) | ✅ Quét liên tục w1–w3, nhiều seed (`experiments/`) |
-| Slide `presentation.pdf` | ⚠️ Deck 13 slide trên Canva đã đủ nội dung; chưa xuất PDF vào repo |
+| Demo HC kẹt / SA thoát trên fixture | ✅ Có test tự động và biểu đồ hội tụ (`scripts/`) |
+| Thí nghiệm đánh đổi trọng số (`P08-WEIGHT-TRADEOFF`) | ✅ Quét liên tục w1–w3, nhiều seed (`scripts/`) |
+| Slide `presentation.pdf` | ✅ Đã xuất PDF (`slides/[PREFIX]_midterm_slides.pdf`) |
 
 ### Cuối kỳ — AI Product (50%)
 
@@ -177,32 +180,35 @@ Nhận xét: trên dữ liệu đầy đủ, SA với 1000 bước **tệ hơn**
 | Upload cohort tùy chỉnh | ❌ Chưa có |
 | Biểu đồ radar/bar kỹ năng, ma trận lịch rảnh | ❌ Chưa có |
 | Đường hội tụ J theo vòng lặp | ⚠️ Thuật toán đã ghi lịch sử J (`history=`), có biểu đồ tĩnh; chưa hiển thị trong app |
-| Báo cáo IEEE `report.pdf` | ❌ Chưa có |
+| Báo cáo IEEE `report.docx` | ✅ Đã hoàn thiện (`report/[PREFIX]_report.docx`) |
 
 ---
 
 ## 7. Vấn đề kỹ thuật phát hiện khi review
 
-1. ~~3 test `test_student_core_is_not_implemented` fail~~ → đã thay bằng test thật cho `objective`, `hill_climbing`, `simulated_annealing` (gồm HC kẹt / SA thoát trên fixture). Hiện **21/21 test pass**.
+1. ~~3 test `test_student_core_is_not_implemented` fail~~ → đã thay bằng test thật cho `objective`, `hill_climbing`, `simulated_annealing` (gồm HC kẹt / SA thoát trên fixture). Hiện **22/22 test pass**.
 2. **HC chậm (~10 s)**: mỗi láng giềng tính lại toàn bộ `objective` trên 60 người. Có thể tính delta chỉ cho 2 nhóm bị swap.
 3. **Tham số SA mặc định chưa tối ưu**: 1000 bước là quá ít cho 60 người và T₀ = 0,05 quá nóng (mục 5.1). Mặc định chưa được đổi để không làm lệch số liệu đã báo cáo.
 4. ~~Thuật toán chưa trả về lịch sử J~~ → đã thêm tham số `history`; SA nhận thêm `initial_temperature`, `cooling_rate`.
 5. `team_size_penalty` thực tế luôn bằng 0 vì 60 chia hết cho 3 và 4 và swap 1-1 không đổi kích thước nhóm.
 6. `team_size` bị bỏ qua khi truyền `initial_teams`.
 7. `import random` đặt trong thân hàm (trái với quy ước import ở đầu file).
-8. Virtualenv cục bộ tên `project-08-team-formation/` dùng Python 3.13, trong khi README yêu cầu 3.11 (venv đã tự có `.gitignore` nên không bị commit). Hệ quả: `numpy==1.26.4` không có wheel cho 3.13 nên bị build bằng MinGW và **crash khi import** → matplotlib (và có thể cả Streamlit) không chạy được trong venv này. Cách sửa: dùng Python 3.11, hoặc nâng bản pin numpy/matplotlib.
+8. Yêu cầu môi trường **Python 3.11**: `numpy==1.26.4` không có wheel dựng sẵn cho Python 3.13 nên cần tạo virtualenv bằng Python 3.11.
 
 ---
 
 ## 8. Cách chạy
 
 ```bash
-# Windows (dùng venv có sẵn)
-project-08-team-formation\Scripts\activate
+# Tạo và kích hoạt môi trường ảo Python 3.11
+py -3.11 -m venv .venv
+.venv\Scripts\activate
 pip install -r requirements.txt
 
-pytest tests/                       # chạy test
-streamlit run starter/app.py        # mở dashboard
+pytest tests/                                   # chạy 22/22 test
+streamlit run starter/app.py                    # mở dashboard
+python scripts/plot_results.py                  # vẽ lại 4 biểu đồ thực nghiệm
+python scripts/run_experiments.py --workers 8   # chạy lại toàn bộ 450 lượt thực nghiệm
 python scripts/generate_students.py --seed 42   # tái tạo CSV (giống hệt bản commit)
 ```
 

@@ -1,0 +1,3122 @@
+[
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 0,
+  "J": 0.25055526704866443,
+  "terms": {
+   "skill_imbalance": 0.21735408520179572,
+   "schedule_conflict": 0.6674074074074074,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 7.00005330145359e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 0,
+  "J": 0.07170370370370371,
+  "terms": {
+   "skill_imbalance": 0.007407407407407408,
+   "schedule_conflict": 0.5485185185185185,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 14.691738299967255
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 0,
+  "iterations": 1000,
+  "J": 0.10213313235603112,
+  "terms": {
+   "skill_imbalance": 0.025481194371049745,
+   "schedule_conflict": 0.6096296296296296,
+   "role_imbalance": 0.23333333333333334
+  },
+  "seconds": 0.31193009996786714
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 0,
+  "iterations": 20000,
+  "J": 0.07744669985585825,
+  "terms": {
+   "skill_imbalance": 0.010029677042760445,
+   "schedule_conflict": 0.5875925925925927,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.65745469997637
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 1,
+  "J": 0.21649085075757946,
+  "terms": {
+   "skill_imbalance": 0.17162714129389658,
+   "schedule_conflict": 0.6635185185185185,
+   "role_imbalance": 0.3
+  },
+  "seconds": 1.100008375942707e-06
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 1,
+  "J": 0.06868744059659898,
+  "terms": {
+   "skill_imbalance": 0.010029677042760445,
+   "schedule_conflict": 0.5,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 15.781846099998802
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 1,
+  "iterations": 1000,
+  "J": 0.10509862106270311,
+  "terms": {
+   "skill_imbalance": 0.03186046395200973,
+   "schedule_conflict": 0.627962962962963,
+   "role_imbalance": 0.2
+  },
+  "seconds": 0.32241500000236556
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 1,
+  "iterations": 20000,
+  "J": 0.0740022554114138,
+  "terms": {
+   "skill_imbalance": 0.010029677042760445,
+   "schedule_conflict": 0.5364814814814814,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 6.642289999988861
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 2,
+  "J": 0.22097275798081137,
+  "terms": {
+   "skill_imbalance": 0.18033145320010088,
+   "schedule_conflict": 0.6474074074074074,
+   "role_imbalance": 0.3
+  },
+  "seconds": 5.00003807246685e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 2,
+  "J": 0.07394669985585825,
+  "terms": {
+   "skill_imbalance": 0.010029677042760445,
+   "schedule_conflict": 0.535925925925926,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 14.190277100016829
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 2,
+  "iterations": 1000,
+  "J": 0.09314550236998684,
+  "terms": {
+   "skill_imbalance": 0.01814436846506058,
+   "schedule_conflict": 0.6211111111111111,
+   "role_imbalance": 0.18333333333333332
+  },
+  "seconds": 0.30736700003035367
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 2,
+  "iterations": 20000,
+  "J": 0.08005244507682133,
+  "terms": {
+   "skill_imbalance": 0.01385799032138497,
+   "schedule_conflict": 0.5535185185185185,
+   "role_imbalance": 0.15
+  },
+  "seconds": 6.617276199976914
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 3,
+  "J": 0.2074642154158453,
+  "terms": {
+   "skill_imbalance": 0.15333512255173667,
+   "schedule_conflict": 0.6846296296296297,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 4.00003045797348e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 3,
+  "J": 0.06781481481481483,
+  "terms": {
+   "skill_imbalance": 0.007407407407407408,
+   "schedule_conflict": 0.5096296296296297,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 14.875852899975143
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 3,
+  "iterations": 1000,
+  "J": 0.09782084328492532,
+  "terms": {
+   "skill_imbalance": 0.03186046395200973,
+   "schedule_conflict": 0.5885185185185186,
+   "role_imbalance": 0.16666666666666666
+  },
+  "seconds": 0.2873585000052117
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 3,
+  "iterations": 20000,
+  "J": 0.0763117043360806,
+  "terms": {
+   "skill_imbalance": 0.01385799032138497,
+   "schedule_conflict": 0.5327777777777778,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 6.591390899964608
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 4,
+  "J": 0.21518763659048284,
+  "terms": {
+   "skill_imbalance": 0.1651093221133882,
+   "schedule_conflict": 0.6794444444444444,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 5.00003807246685e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 4,
+  "J": 0.07407407407407408,
+  "terms": {
+   "skill_imbalance": 0.007407407407407408,
+   "schedule_conflict": 0.5722222222222223,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 15.377288300020155
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 4,
+  "iterations": 1000,
+  "J": 0.09852469009774707,
+  "terms": {
+   "skill_imbalance": 0.021596118129056666,
+   "schedule_conflict": 0.6174074074074074,
+   "role_imbalance": 0.21666666666666667
+  },
+  "seconds": 0.3077894999878481
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 4,
+  "iterations": 20000,
+  "J": 0.0727962962962963,
+  "terms": {
+   "skill_imbalance": 0.007407407407407408,
+   "schedule_conflict": 0.5427777777777778,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 6.684346099966206
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 5,
+  "J": 0.23761933058093507,
+  "terms": {
+   "skill_imbalance": 0.20265724474525115,
+   "schedule_conflict": 0.6909259259259259,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 8.00006091594696e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 5,
+  "J": 0.06850000000000002,
+  "terms": {
+   "skill_imbalance": 0.007407407407407408,
+   "schedule_conflict": 0.5164814814814815,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 16.2656514000264
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 5,
+  "iterations": 1000,
+  "J": 0.10097272784301708,
+  "terms": {
+   "skill_imbalance": 0.02636315617785509,
+   "schedule_conflict": 0.6418518518518519,
+   "role_imbalance": 0.18333333333333332
+  },
+  "seconds": 0.34209849999751896
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 5,
+  "iterations": 20000,
+  "J": 0.07655781096696936,
+  "terms": {
+   "skill_imbalance": 0.010029677042760445,
+   "schedule_conflict": 0.5453703703703704,
+   "role_imbalance": 0.15
+  },
+  "seconds": 6.53495570004452
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 6,
+  "J": 0.22275555939179442,
+  "terms": {
+   "skill_imbalance": 0.16771958219991795,
+   "schedule_conflict": 0.6868518518518518,
+   "role_imbalance": 0.36666666666666664
+  },
+  "seconds": 7.00005330145359e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 6,
+  "J": 0.06892592592592593,
+  "terms": {
+   "skill_imbalance": 0.007407407407407408,
+   "schedule_conflict": 0.5207407407407407,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 15.405806299997494
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 6,
+  "iterations": 1000,
+  "J": 0.09792195725868398,
+  "terms": {
+   "skill_imbalance": 0.027216552697590865,
+   "schedule_conflict": 0.6387037037037037,
+   "role_imbalance": 0.15
+  },
+  "seconds": 0.33543909998843446
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 6,
+  "iterations": 20000,
+  "J": 0.07992818133733971,
+  "terms": {
+   "skill_imbalance": 0.010029677042760445,
+   "schedule_conflict": 0.5790740740740741,
+   "role_imbalance": 0.15
+  },
+  "seconds": 6.7459766999818385
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 7,
+  "J": 0.22137654257356693,
+  "terms": {
+   "skill_imbalance": 0.17109347351779403,
+   "schedule_conflict": 0.6827777777777778,
+   "role_imbalance": 0.3333333333333333
+  },
+  "seconds": 7.999478839337826e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 7,
+  "J": 0.07111336652252491,
+  "terms": {
+   "skill_imbalance": 0.010029677042760445,
+   "schedule_conflict": 0.5242592592592593,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 14.84568530000979
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 7,
+  "iterations": 1000,
+  "J": 0.0906080006323769,
+  "terms": {
+   "skill_imbalance": 0.01385799032138497,
+   "schedule_conflict": 0.6257407407407407,
+   "role_imbalance": 0.18333333333333332
+  },
+  "seconds": 0.32692039996618405
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 7,
+  "iterations": 20000,
+  "J": 0.07914814814814815,
+  "terms": {
+   "skill_imbalance": 0.007407407407407408,
+   "schedule_conflict": 0.5896296296296296,
+   "role_imbalance": 0.15
+  },
+  "seconds": 6.700057399983052
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 8,
+  "J": 0.21345483389140263,
+  "terms": {
+   "skill_imbalance": 0.16033230238454343,
+   "schedule_conflict": 0.6622222222222223,
+   "role_imbalance": 0.35
+  },
+  "seconds": 5.00003807246685e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 8,
+  "J": 0.07196521837437676,
+  "terms": {
+   "skill_imbalance": 0.010029677042760445,
+   "schedule_conflict": 0.5161111111111112,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 17.135854699998163
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 8,
+  "iterations": 1000,
+  "J": 0.09133086073797253,
+  "terms": {
+   "skill_imbalance": 0.015419748144193576,
+   "schedule_conflict": 0.622037037037037,
+   "role_imbalance": 0.18333333333333332
+  },
+  "seconds": 0.31889489997411147
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 8,
+  "iterations": 20000,
+  "J": 0.07763188504104343,
+  "terms": {
+   "skill_imbalance": 0.010029677042760445,
+   "schedule_conflict": 0.5894444444444444,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.695699899981264
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 9,
+  "J": 0.22820196440055618,
+  "terms": {
+   "skill_imbalance": 0.19092344120714377,
+   "schedule_conflict": 0.6788888888888889,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 1.00000761449337e-06
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 9,
+  "J": 0.0737962962962963,
+  "terms": {
+   "skill_imbalance": 0.007407407407407408,
+   "schedule_conflict": 0.5694444444444444,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 12.612211700004991
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 9,
+  "iterations": 1000,
+  "J": 0.09701455373925469,
+  "terms": {
+   "skill_imbalance": 0.023618674653961717,
+   "schedule_conflict": 0.6381481481481482,
+   "role_imbalance": 0.16666666666666666
+  },
+  "seconds": 0.34668100002454594
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SKILL-PRIORITY",
+  "weights": {
+   "w1": 0.7,
+   "w2": 0.1,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 9,
+  "iterations": 20000,
+  "J": 0.0765925925925926,
+  "terms": {
+   "skill_imbalance": 0.007407407407407408,
+   "schedule_conflict": 0.5807407407407408,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 6.86479949997738
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 0,
+  "J": 0.5205872603720314,
+  "terms": {
+   "skill_imbalance": 0.21735408520179572,
+   "schedule_conflict": 0.6674074074074074,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 0,
+  "J": 0.2453570280548084,
+  "terms": {
+   "skill_imbalance": 0.1498665768443804,
+   "schedule_conflict": 0.29814814814814816,
+   "role_imbalance": 0.21666666666666667
+  },
+  "seconds": 19.089445599995088
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 0,
+  "iterations": 1000,
+  "J": 0.3108911257284195,
+  "terms": {
+   "skill_imbalance": 0.13594829432123196,
+   "schedule_conflict": 0.38185185185185183,
+   "role_imbalance": 0.3
+  },
+  "seconds": 0.32473120000213385
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 0,
+  "iterations": 20000,
+  "J": 0.2365656496767963,
+  "terms": {
+   "skill_imbalance": 0.11176760787907432,
+   "schedule_conflict": 0.28388888888888886,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 6.763056399999186
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 1,
+  "J": 0.5116256770923525,
+  "terms": {
+   "skill_imbalance": 0.17162714129389658,
+   "schedule_conflict": 0.6635185185185185,
+   "role_imbalance": 0.3
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 1,
+  "J": 0.24965800682146008,
+  "terms": {
+   "skill_imbalance": 0.1232467348812676,
+   "schedule_conflict": 0.30333333333333334,
+   "role_imbalance": 0.25
+  },
+  "seconds": 14.260909999953583
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 1,
+  "iterations": 1000,
+  "J": 0.3073943542862805,
+  "terms": {
+   "skill_imbalance": 0.13357317249243444,
+   "schedule_conflict": 0.3748148148148148,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 0.33430779998889193
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 1,
+  "iterations": 20000,
+  "J": 0.24195962372105315,
+  "terms": {
+   "skill_imbalance": 0.11774438535868013,
+   "schedule_conflict": 0.2907407407407407,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 6.626520399993751
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 2,
+  "J": 0.5012183305051953,
+  "terms": {
+   "skill_imbalance": 0.18033145320010088,
+   "schedule_conflict": 0.6474074074074074,
+   "role_imbalance": 0.3
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 2,
+  "J": 0.23339852666548622,
+  "terms": {
+   "skill_imbalance": 0.12268897035856635,
+   "schedule_conflict": 0.28018518518518515,
+   "role_imbalance": 0.25
+  },
+  "seconds": 14.408354800019879
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 2,
+  "iterations": 1000,
+  "J": 0.3811617885232699,
+  "terms": {
+   "skill_imbalance": 0.1671734407882544,
+   "schedule_conflict": 0.49444444444444446,
+   "role_imbalance": 0.18333333333333332
+  },
+  "seconds": 0.32981219998328015
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 2,
+  "iterations": 20000,
+  "J": 0.23071888066262358,
+  "terms": {
+   "skill_imbalance": 0.1345962140336429,
+   "schedule_conflict": 0.2770370370370371,
+   "role_imbalance": 0.23333333333333334
+  },
+  "seconds": 6.633753500005696
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 3,
+  "J": 0.526240919662581,
+  "terms": {
+   "skill_imbalance": 0.15333512255173667,
+   "schedule_conflict": 0.6846296296296297,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 8.00006091594696e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 3,
+  "J": 0.24158261816687981,
+  "terms": {
+   "skill_imbalance": 0.1252706261132427,
+   "schedule_conflict": 0.29388888888888887,
+   "role_imbalance": 0.23333333333333334
+  },
+  "seconds": 14.687369999999646
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 3,
+  "iterations": 1000,
+  "J": 0.33841611894932994,
+  "terms": {
+   "skill_imbalance": 0.1573093376414467,
+   "schedule_conflict": 0.4157407407407408,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 0.3701631000149064
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 3,
+  "iterations": 20000,
+  "J": 0.23720702706246458,
+  "terms": {
+   "skill_imbalance": 0.11558878914316471,
+   "schedule_conflict": 0.2842592592592592,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 6.692779699980747
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 4,
+  "J": 0.5237887099891165,
+  "terms": {
+   "skill_imbalance": 0.1651093221133882,
+   "schedule_conflict": 0.6794444444444444,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 1.100008375942707e-06
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 4,
+  "J": 0.23704679993260624,
+  "terms": {
+   "skill_imbalance": 0.12398651784458063,
+   "schedule_conflict": 0.2875925925925926,
+   "role_imbalance": 0.23333333333333334
+  },
+  "seconds": 16.58888019999722
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 4,
+  "iterations": 1000,
+  "J": 0.32815774757846367,
+  "terms": {
+   "skill_imbalance": 0.16676266096982176,
+   "schedule_conflict": 0.40925925925925927,
+   "role_imbalance": 0.25
+  },
+  "seconds": 0.3252798999892548
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 4,
+  "iterations": 20000,
+  "J": 0.2346341966298206,
+  "terms": {
+   "skill_imbalance": 0.11578641074265042,
+   "schedule_conflict": 0.28055555555555556,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 6.668004299979657
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 5,
+  "J": 0.5305805392893398,
+  "terms": {
+   "skill_imbalance": 0.20265724474525115,
+   "schedule_conflict": 0.6909259259259259,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 4.00003045797348e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 5,
+  "J": 0.24139811721517243,
+  "terms": {
+   "skill_imbalance": 0.12472191289246472,
+   "schedule_conflict": 0.29370370370370374,
+   "role_imbalance": 0.23333333333333334
+  },
+  "seconds": 17.454094299988355
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 5,
+  "iterations": 1000,
+  "J": 0.3571897521853762,
+  "terms": {
+   "skill_imbalance": 0.11578641074265042,
+   "schedule_conflict": 0.46277777777777784,
+   "role_imbalance": 0.21666666666666667
+  },
+  "seconds": 0.32597679999889806
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 5,
+  "iterations": 20000,
+  "J": 0.23669380681200178,
+  "terms": {
+   "skill_imbalance": 0.1082343644163145,
+   "schedule_conflict": 0.2798148148148148,
+   "role_imbalance": 0.3
+  },
+  "seconds": 6.6757978000096045
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 6,
+  "J": 0.5342349211829547,
+  "terms": {
+   "skill_imbalance": 0.16771958219991795,
+   "schedule_conflict": 0.6868518518518518,
+   "role_imbalance": 0.36666666666666664
+  },
+  "seconds": 7.00005330145359e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 6,
+  "J": 0.24392672157585804,
+  "terms": {
+   "skill_imbalance": 0.11278573427709873,
+   "schedule_conflict": 0.2942592592592593,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 16.49910010001622
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 6,
+  "iterations": 1000,
+  "J": 0.3478789144631761,
+  "terms": {
+   "skill_imbalance": 0.1252706261132427,
+   "schedule_conflict": 0.44574074074074077,
+   "role_imbalance": 0.23333333333333334
+  },
+  "seconds": 0.34600640001008287
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 6,
+  "iterations": 20000,
+  "J": 0.23428080319491798,
+  "terms": {
+   "skill_imbalance": 0.09447469861584687,
+   "schedule_conflict": 0.2783333333333333,
+   "role_imbalance": 0.3
+  },
+  "seconds": 6.698486800014507
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 7,
+  "J": 0.5283871251295572,
+  "terms": {
+   "skill_imbalance": 0.17109347351779403,
+   "schedule_conflict": 0.6827777777777778,
+   "role_imbalance": 0.3333333333333333
+  },
+  "seconds": 5.00003807246685e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 7,
+  "J": 0.23674955836273373,
+  "terms": {
+   "skill_imbalance": 0.08638447251622666,
+   "schedule_conflict": 0.28777777777777774,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 18.367939400020987
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 7,
+  "iterations": 1000,
+  "J": 0.3349556500029618,
+  "terms": {
+   "skill_imbalance": 0.1084453889185074,
+   "schedule_conflict": 0.41777777777777775,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 0.339236699976027
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 7,
+  "iterations": 20000,
+  "J": 0.23870015288380042,
+  "terms": {
+   "skill_imbalance": 0.10348301031948583,
+   "schedule_conflict": 0.28574074074074074,
+   "role_imbalance": 0.2833333333333333
+  },
+  "seconds": 6.661949999979697
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 8,
+  "J": 0.5145887857940099,
+  "terms": {
+   "skill_imbalance": 0.16033230238454343,
+   "schedule_conflict": 0.6622222222222223,
+   "role_imbalance": 0.35
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 8,
+  "J": 0.22780246755383424,
+  "terms": {
+   "skill_imbalance": 0.1204320829457501,
+   "schedule_conflict": 0.26537037037037037,
+   "role_imbalance": 0.3
+  },
+  "seconds": 15.882098699978087
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 8,
+  "iterations": 1000,
+  "J": 0.32955888540475103,
+  "terms": {
+   "skill_imbalance": 0.10781107626973234,
+   "schedule_conflict": 0.42444444444444446,
+   "role_imbalance": 0.21666666666666667
+  },
+  "seconds": 0.3275782000273466
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 8,
+  "iterations": 20000,
+  "J": 0.2374879423031348,
+  "terms": {
+   "skill_imbalance": 0.1263609045128295,
+   "schedule_conflict": 0.28074074074074074,
+   "role_imbalance": 0.2833333333333333
+  },
+  "seconds": 6.638052399968728
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 9,
+  "J": 0.5209812330096032,
+  "terms": {
+   "skill_imbalance": 0.19092344120714377,
+   "schedule_conflict": 0.6788888888888889,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 9,
+  "J": 0.24657895651410114,
+  "terms": {
+   "skill_imbalance": 0.09227104662249282,
+   "schedule_conflict": 0.30574074074074076,
+   "role_imbalance": 0.23333333333333334
+  },
+  "seconds": 17.108374600007664
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 9,
+  "iterations": 1000,
+  "J": 0.33620149594350585,
+  "terms": {
+   "skill_imbalance": 0.11053347795357725,
+   "schedule_conflict": 0.4192592592592593,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 0.32248339999932796
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-SCHEDULE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.7,
+   "w3": 0.1,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 9,
+  "iterations": 20000,
+  "J": 0.23503282610724388,
+  "terms": {
+   "skill_imbalance": 0.08847640922058725,
+   "schedule_conflict": 0.2874074074074074,
+   "role_imbalance": 0.25
+  },
+  "seconds": 6.569885600009002
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 0,
+  "J": 0.31014281592758697,
+  "terms": {
+   "skill_imbalance": 0.21735408520179572,
+   "schedule_conflict": 0.6674074074074074,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 9.00006853044033e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 0,
+  "J": 0.1264685745888562,
+  "terms": {
+   "skill_imbalance": 0.033945005147821034,
+   "schedule_conflict": 0.4140740740740741,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 16.554436399950646
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 0,
+  "iterations": 1000,
+  "J": 0.15703921125245446,
+  "terms": {
+   "skill_imbalance": 0.11909581622824834,
+   "schedule_conflict": 0.6346296296296295,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.3298769000102766
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 0,
+  "iterations": 20000,
+  "J": 0.13902650670278122,
+  "terms": {
+   "skill_imbalance": 0.0839687707315158,
+   "schedule_conflict": 0.4896296296296297,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.733841100009158
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 1,
+  "J": 0.2935145659812415,
+  "terms": {
+   "skill_imbalance": 0.17162714129389658,
+   "schedule_conflict": 0.6635185185185185,
+   "role_imbalance": 0.3
+  },
+  "seconds": 9.00006853044033e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 1,
+  "J": 0.12489700169310758,
+  "terms": {
+   "skill_imbalance": 0.035266313227372094,
+   "schedule_conflict": 0.397037037037037,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 16.903820500010625
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 1,
+  "iterations": 1000,
+  "J": 0.1493379689586954,
+  "terms": {
+   "skill_imbalance": 0.07745376366102777,
+   "schedule_conflict": 0.5992592592592593,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.3416890000225976
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 1,
+  "iterations": 20000,
+  "J": 0.1283473016048862,
+  "terms": {
+   "skill_imbalance": 0.05625079382663959,
+   "schedule_conflict": 0.41055555555555556,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.71061050001299
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 2,
+  "J": 0.29277388606075083,
+  "terms": {
+   "skill_imbalance": 0.18033145320010088,
+   "schedule_conflict": 0.6474074074074074,
+   "role_imbalance": 0.3
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 2,
+  "J": 0.1301704807097919,
+  "terms": {
+   "skill_imbalance": 0.043927029320141225,
+   "schedule_conflict": 0.4411111111111111,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 15.38239220000105
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 2,
+  "iterations": 1000,
+  "J": 0.15268780048213865,
+  "terms": {
+   "skill_imbalance": 0.10928541222879372,
+   "schedule_conflict": 0.600925925925926,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.33514799998374656
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 2,
+  "iterations": 20000,
+  "J": 0.13492125090759602,
+  "terms": {
+   "skill_imbalance": 0.05902732389077491,
+   "schedule_conflict": 0.4735185185185185,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.720990300003905
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 3,
+  "J": 0.3054631418848033,
+  "terms": {
+   "skill_imbalance": 0.15333512255173667,
+   "schedule_conflict": 0.6846296296296297,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 3,
+  "J": 0.12874635236663395,
+  "terms": {
+   "skill_imbalance": 0.033945005147821034,
+   "schedule_conflict": 0.4368518518518519,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 16.479110799962655
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 3,
+  "iterations": 1000,
+  "J": 0.15106327980981005,
+  "terms": {
+   "skill_imbalance": 0.10304020550550781,
+   "schedule_conflict": 0.590925925925926,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.35116200003540143
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 3,
+  "iterations": 20000,
+  "J": 0.13578537013030123,
+  "terms": {
+   "skill_imbalance": 0.057853701303012255,
+   "schedule_conflict": 0.48333333333333334,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.724285100004636
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 4,
+  "J": 0.3061220433224499,
+  "terms": {
+   "skill_imbalance": 0.1651093221133882,
+   "schedule_conflict": 0.6794444444444444,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 8.00006091594696e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 4,
+  "J": 0.12588303972341006,
+  "terms": {
+   "skill_imbalance": 0.0417933601970636,
+   "schedule_conflict": 0.4003703703703704,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 16.95557240000926
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 4,
+  "iterations": 1000,
+  "J": 0.148636341279074,
+  "terms": {
+   "skill_imbalance": 0.08451156093888805,
+   "schedule_conflict": 0.5851851851851853,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.3113121999776922
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 4,
+  "iterations": 20000,
+  "J": 0.13499471800294624,
+  "terms": {
+   "skill_imbalance": 0.04791014299242532,
+   "schedule_conflict": 0.4853703703703704,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.723204799985979
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 5,
+  "J": 0.27602498373378437,
+  "terms": {
+   "skill_imbalance": 0.20265724474525115,
+   "schedule_conflict": 0.6909259259259259,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 1.200009137392044e-06
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 5,
+  "J": 0.12624197333175152,
+  "terms": {
+   "skill_imbalance": 0.061678992576774304,
+   "schedule_conflict": 0.38407407407407407,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 17.547681500029285
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 5,
+  "iterations": 1000,
+  "J": 0.15526846581146952,
+  "terms": {
+   "skill_imbalance": 0.11657354700358395,
+   "schedule_conflict": 0.6194444444444446,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.32672330003697425
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 5,
+  "iterations": 20000,
+  "J": 0.13351740368495402,
+  "terms": {
+   "skill_imbalance": 0.0753592220347252,
+   "schedule_conflict": 0.4431481481481481,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.633975999953691
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 6,
+  "J": 0.3421238100718436,
+  "terms": {
+   "skill_imbalance": 0.16771958219991795,
+   "schedule_conflict": 0.6868518518518518,
+   "role_imbalance": 0.36666666666666664
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 6,
+  "J": 0.1241659403804391,
+  "terms": {
+   "skill_imbalance": 0.03777051491550211,
+   "schedule_conflict": 0.38722222222222225,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 19.402156200027093
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 6,
+  "iterations": 1000,
+  "J": 0.15446722591536827,
+  "terms": {
+   "skill_imbalance": 0.09615374063516421,
+   "schedule_conflict": 0.6318518518518519,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.3254375999676995
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 6,
+  "iterations": 20000,
+  "J": 0.1309266482366682,
+  "terms": {
+   "skill_imbalance": 0.06093314903334847,
+   "schedule_conflict": 0.4316666666666667,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.652254400018137
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 7,
+  "J": 0.3187204584628905,
+  "terms": {
+   "skill_imbalance": 0.17109347351779403,
+   "schedule_conflict": 0.6827777777777778,
+   "role_imbalance": 0.3333333333333333
+  },
+  "seconds": 7.00005330145359e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 7,
+  "J": 0.12857672889805594,
+  "terms": {
+   "skill_imbalance": 0.06632284453611502,
+   "schedule_conflict": 0.4027777777777778,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 19.365693899977487
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 7,
+  "iterations": 1000,
+  "J": 0.15512607880972634,
+  "terms": {
+   "skill_imbalance": 0.10348301031948581,
+   "schedule_conflict": 0.6311111111111111,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.3306023000041023
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 7,
+  "iterations": 20000,
+  "J": 0.13645005607033767,
+  "terms": {
+   "skill_imbalance": 0.033945005147821034,
+   "schedule_conflict": 0.513888888888889,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.777963100001216
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 8,
+  "J": 0.32725545246067655,
+  "terms": {
+   "skill_imbalance": 0.16033230238454343,
+   "schedule_conflict": 0.6622222222222223,
+   "role_imbalance": 0.35
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 8,
+  "J": 0.12512738418722788,
+  "terms": {
+   "skill_imbalance": 0.03257013816857511,
+   "schedule_conflict": 0.4020370370370371,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 16.475557399971876
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 8,
+  "iterations": 1000,
+  "J": 0.14937180832316854,
+  "terms": {
+   "skill_imbalance": 0.1005699350835373,
+   "schedule_conflict": 0.5764814814814815,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.3284997000009753
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 8,
+  "iterations": 20000,
+  "J": 0.13047823337127307,
+  "terms": {
+   "skill_imbalance": 0.04978233371273075,
+   "schedule_conflict": 0.43833333333333335,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.67696369998157
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "random",
+  "seed": 9,
+  "J": 0.2736478996762699,
+  "terms": {
+   "skill_imbalance": 0.19092344120714377,
+   "schedule_conflict": 0.6788888888888889,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 4.00003045797348e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "hc",
+  "seed": 9,
+  "J": 0.12480439918311124,
+  "terms": {
+   "skill_imbalance": 0.02804399183111246,
+   "schedule_conflict": 0.4033333333333333,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 24.027084000001196
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 9,
+  "iterations": 1000,
+  "J": 0.15641769094106256,
+  "terms": {
+   "skill_imbalance": 0.11676950200321812,
+   "schedule_conflict": 0.6307407407407408,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.31400589999975637
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-ROLE-PRIORITY",
+  "weights": {
+   "w1": 0.1,
+   "w2": 0.1,
+   "w3": 0.7,
+   "w4": 0.1
+  },
+  "algo": "sa",
+  "seed": 9,
+  "iterations": 20000,
+  "J": 0.13714109338258823,
+  "terms": {
+   "skill_imbalance": 0.04233685975180802,
+   "schedule_conflict": 0.5124074074074074,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.748435699963011
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 0,
+  "J": 0.30035703981896744,
+  "terms": {
+   "skill_imbalance": 0.21735408520179572,
+   "schedule_conflict": 0.6674074074074074,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 7.00005330145359e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 0,
+  "J": 0.145110946813617,
+  "terms": {
+   "skill_imbalance": 0.03896230577298642,
+   "schedule_conflict": 0.42481481481481487,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 16.921209899999667
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 0,
+  "iterations": 1000,
+  "J": 0.18680586230670462,
+  "terms": {
+   "skill_imbalance": 0.06055678256015171,
+   "schedule_conflict": 0.5700000000000001,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.31760439998470247
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 0,
+  "iterations": 20000,
+  "J": 0.13972809889686327,
+  "terms": {
+   "skill_imbalance": 0.031134617809675285,
+   "schedule_conflict": 0.41111111111111115,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.657202800037339
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 1,
+  "J": 0.28378641495310375,
+  "terms": {
+   "skill_imbalance": 0.17162714129389658,
+   "schedule_conflict": 0.6635185185185185,
+   "role_imbalance": 0.3
+  },
+  "seconds": 6.999471224844456e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 1,
+  "J": 0.14283810313880713,
+  "terms": {
+   "skill_imbalance": 0.033945005147821034,
+   "schedule_conflict": 0.42074074074074075,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 17.949767400044948
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 1,
+  "iterations": 1000,
+  "J": 0.1959719918909646,
+  "terms": {
+   "skill_imbalance": 0.07444352311941399,
+   "schedule_conflict": 0.5761111111111111,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 0.32888050004839897
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 1,
+  "iterations": 20000,
+  "J": 0.14305373983998662,
+  "terms": {
+   "skill_imbalance": 0.03777051491550211,
+   "schedule_conflict": 0.41777777777777775,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.642937800032087
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 2,
+  "J": 0.28193471515187707,
+  "terms": {
+   "skill_imbalance": 0.18033145320010088,
+   "schedule_conflict": 0.6474074074074074,
+   "role_imbalance": 0.3
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 2,
+  "J": 0.1404926400057234,
+  "terms": {
+   "skill_imbalance": 0.04011870817104178,
+   "schedule_conflict": 0.40518518518518515,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 20.13571599998977
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 2,
+  "iterations": 1000,
+  "J": 0.19069172087109107,
+  "terms": {
+   "skill_imbalance": 0.05665577237325317,
+   "schedule_conflict": 0.5727777777777778,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 0.3318881999584846
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 2,
+  "iterations": 20000,
+  "J": 0.14647306107247493,
+  "terms": {
+   "skill_imbalance": 0.04885520725286266,
+   "schedule_conflict": 0.42037037037037034,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.6590547999949194
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 3,
+  "J": 0.2886578547120082,
+  "terms": {
+   "skill_imbalance": 0.15333512255173667,
+   "schedule_conflict": 0.6846296296296297,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 3,
+  "J": 0.1468658809165849,
+  "terms": {
+   "skill_imbalance": 0.033945005147821034,
+   "schedule_conflict": 0.4368518518518519,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 16.460879599966574
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 3,
+  "iterations": 1000,
+  "J": 0.1784317115508016,
+  "terms": {
+   "skill_imbalance": 0.047430549906909994,
+   "schedule_conflict": 0.5496296296296297,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.3270735000260174
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 3,
+  "iterations": 20000,
+  "J": 0.14180555555555555,
+  "terms": {
+   "skill_imbalance": 0.02962962962962963,
+   "schedule_conflict": 0.4209259259259259,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.7686524000018835
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 4,
+  "J": 0.2903051083061248,
+  "terms": {
+   "skill_imbalance": 0.1651093221133882,
+   "schedule_conflict": 0.6794444444444444,
+   "role_imbalance": 0.31666666666666665
+  },
+  "seconds": 7.00005330145359e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 4,
+  "J": 0.13989078815387157,
+  "terms": {
+   "skill_imbalance": 0.04011870817104178,
+   "schedule_conflict": 0.3861111111111111,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 17.97628340002848
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 4,
+  "iterations": 1000,
+  "J": 0.19404320345185488,
+  "terms": {
+   "skill_imbalance": 0.07413577677038237,
+   "schedule_conflict": 0.5853703703703704,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.34605829999782145
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 4,
+  "iterations": 20000,
+  "J": 0.14560185185185184,
+  "terms": {
+   "skill_imbalance": 0.02962962962962963,
+   "schedule_conflict": 0.4361111111111111,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.704853600007482
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 5,
+  "J": 0.29006245933446095,
+  "terms": {
+   "skill_imbalance": 0.20265724474525115,
+   "schedule_conflict": 0.6909259259259259,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 7.00005330145359e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 5,
+  "J": 0.14060493332937876,
+  "terms": {
+   "skill_imbalance": 0.061678992576774304,
+   "schedule_conflict": 0.38407407407407407,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 17.038878899998963
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 5,
+  "iterations": 1000,
+  "J": 0.18144762503483963,
+  "terms": {
+   "skill_imbalance": 0.05745716680602517,
+   "schedule_conflict": 0.535,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 0.33392850001109764
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 5,
+  "iterations": 20000,
+  "J": 0.14464634460001932,
+  "terms": {
+   "skill_imbalance": 0.02636315617785509,
+   "schedule_conflict": 0.43555555555555553,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.739555499982089
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 6,
+  "J": 0.30530952517960913,
+  "terms": {
+   "skill_imbalance": 0.16771958219991795,
+   "schedule_conflict": 0.6868518518518518,
+   "role_imbalance": 0.36666666666666664
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 6,
+  "J": 0.1423169678398543,
+  "terms": {
+   "skill_imbalance": 0.03186046395200973,
+   "schedule_conflict": 0.4207407407407408,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 13.700374500011094
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 6,
+  "iterations": 1000,
+  "J": 0.1840749971923903,
+  "terms": {
+   "skill_imbalance": 0.08204072951030197,
+   "schedule_conflict": 0.5209259259259259,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 0.3264706000336446
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 6,
+  "iterations": 20000,
+  "J": 0.14059408569816786,
+  "terms": {
+   "skill_imbalance": 0.059413379829708464,
+   "schedule_conflict": 0.3862962962962963,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.815800499985926
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 7,
+  "J": 0.2968011461572263,
+  "terms": {
+   "skill_imbalance": 0.17109347351779403,
+   "schedule_conflict": 0.6827777777777778,
+   "role_imbalance": 0.3333333333333333
+  },
+  "seconds": 5.00003807246685e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 7,
+  "J": 0.1369071052277693,
+  "terms": {
+   "skill_imbalance": 0.04596175424441058,
+   "schedule_conflict": 0.385,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 16.503916399960872
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 7,
+  "iterations": 1000,
+  "J": 0.19828954207184402,
+  "terms": {
+   "skill_imbalance": 0.07130631643552421,
+   "schedule_conflict": 0.6051851851851852,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.32656480005243793
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 7,
+  "iterations": 20000,
+  "J": 0.1462457034396599,
+  "terms": {
+   "skill_imbalance": 0.0359087396845654,
+   "schedule_conflict": 0.43240740740740746,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.465403000009246
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 8,
+  "J": 0.2931386311516914,
+  "terms": {
+   "skill_imbalance": 0.16033230238454343,
+   "schedule_conflict": 0.6622222222222223,
+   "role_imbalance": 0.35
+  },
+  "seconds": 6.00004568696022e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 8,
+  "J": 0.13374438639399563,
+  "terms": {
+   "skill_imbalance": 0.03257013816857511,
+   "schedule_conflict": 0.3857407407407408,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 10.716717600007541
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 8,
+  "iterations": 1000,
+  "J": 0.17924264000572343,
+  "terms": {
+   "skill_imbalance": 0.04011870817104178,
+   "schedule_conflict": 0.5435185185185186,
+   "role_imbalance": 0.13333333333333333
+  },
+  "seconds": 0.3292566000018269
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 8,
+  "iterations": 20000,
+  "J": 0.1399423604092087,
+  "terms": {
+   "skill_imbalance": 0.020510182377575494,
+   "schedule_conflict": 0.42259259259259263,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 6.3915960000013
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "random",
+  "seed": 9,
+  "J": 0.28411974919067484,
+  "terms": {
+   "skill_imbalance": 0.19092344120714377,
+   "schedule_conflict": 0.6788888888888889,
+   "role_imbalance": 0.26666666666666666
+  },
+  "seconds": 7.999478839337826e-07
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "hc",
+  "seed": 9,
+  "J": 0.14604894153433862,
+  "terms": {
+   "skill_imbalance": 0.052899469841058144,
+   "schedule_conflict": 0.4146296296296297,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 12.070321400009561
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 9,
+  "iterations": 1000,
+  "J": 0.1861240234211515,
+  "terms": {
+   "skill_imbalance": 0.04838498257349488,
+   "schedule_conflict": 0.5794444444444444,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 0.3136489000171423
+ },
+ {
+  "exp": "comparison",
+  "scenario": "P08-WEIGHT-TRADEOFF",
+  "weights": {
+   "w1": 0.25,
+   "w2": 0.25,
+   "w3": 0.25,
+   "w4": 0.25
+  },
+  "algo": "sa",
+  "seed": 9,
+  "iterations": 20000,
+  "J": 0.13699289376578022,
+  "terms": {
+   "skill_imbalance": 0.03186046395200973,
+   "schedule_conflict": 0.39944444444444444,
+   "role_imbalance": 0.11666666666666667
+  },
+  "seconds": 5.432409200002439
+ }
+]
