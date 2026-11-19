@@ -13,16 +13,16 @@
 
 Given a cohort of 60 synthetic students (`data/students_seed42.csv`, seed `42`), the Smart Team Formation Optimizer partitions all students into teams of 3 to 4 members by minimizing a normalized multi-criteria scalar objective $J \in [0, 1]$ (lower is better):
 
-$$J = w_1 \cdot \text{skill\_imbalance} + w_2 \cdot \text{schedule\_conflict} + w_3 \cdot \text{role\_imbalance} + w_4 \cdot \text{team\_size\_penalty}$$
+$$J = w_1 \cdot \text{SkillImbalance} + w_2 \cdot \text{ScheduleConflict} + w_3 \cdot \text{RoleImbalance} + w_4 \cdot \text{TeamSizePenalty}$$
 
 Each objective term is implemented from first principles in `starter/student_core.py::objective`:
 
 | Weight | Term Name | Mathematical & Implementation Definition | Range |
 |---|---|---|---|
 | $w_1$ | `skill_imbalance` | Population standard deviation of per-team mean total skill (`programming + mathematics + presentation`), normalized by $3 \times (10 - 1) / 2 = 13.5$. | $[0, 1]$ |
-| $w_2$ | `schedule_conflict` | Mean across teams of average pairwise Jaccard distance $1 - |A \cap B| / |A \cup B|$ on 6-bit weekly `availability_vector` (`Mon`–`Sat`, fallback `1.0` if union is empty). | $[0, 1]$ |
-| $w_3$ | `role_imbalance` | Mean across teams of $(n - \text{unique\_roles}) / n$ over `{Leader, Coder, Researcher, Presenter}`, where $n$ is team size. | $[0, 1)$ |
-| $w_4$ | `team_size_penalty` | Mean across teams of $\max(\text{min\_size} - n,\; n - \text{max\_size},\; 0) / \text{min\_size}$ with $\text{min\_size} = 3$ and $\text{max\_size} = 4$. | $[0, \infty)$ |
+| $w_2$ | `schedule_conflict` | Mean across teams of average pairwise Jaccard distance $1 - \lvert A \cap B \rvert / \lvert A \cup B \rvert$ on 6-bit weekly `availability_vector` (`Mon`–`Sat`, fallback `1.0` if union is empty). | $[0, 1]$ |
+| $w_3$ | `role_imbalance` | Mean across teams of $(n - u) / n$ over `{Leader, Coder, Researcher, Presenter}`, where $n$ is team size and $u$ is the count of distinct preferred roles in the team. | $[0, 1)$ |
+| $w_4$ | `team_size_penalty` | Mean across teams of $\max(n_{\min} - n,\; n - n_{\max},\; 0) / n_{\min}$ with $n_{\min} = 3$ and $n_{\max} = 4$. | $[0, \infty)$ |
 
 All student records, skills, roles, and weekly availability vectors in `data/` are strictly synthetic educational data.
 
