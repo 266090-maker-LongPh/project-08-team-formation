@@ -1,7 +1,7 @@
-"""Experiments for the Project 08 midterm analysis.
+"""Experiments for the Project 08 analysis.
 
 Runs four experiments on the committed synthetic cohort and writes the raw
-numbers to experiments/results/*.json (plot them with plot_results.py):
+numbers to scripts/results/*.json (plot them with plot_results.py):
 
 1. weight_sweep  - sweep one weight continuously from 0 to 1 (the other two
                    share the rest) and measure each objective term.
@@ -11,7 +11,7 @@ numbers to experiments/results/*.json (plot them with plot_results.py):
 4. convergence   - J per objective evaluation for HC and SA (full cohort and
                    the P08-HC-LOCAL-OPTIMUM fixture).
 
-Usage: python experiments/run_experiments.py [--seeds 5] [--workers 8]
+Usage: python scripts/run_experiments.py [--seeds 5] [--workers 8]
 """
 
 from __future__ import annotations

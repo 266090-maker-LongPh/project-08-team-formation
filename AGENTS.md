@@ -11,23 +11,21 @@ with Local Search (Hill Climbing, Simulated Annealing). Python + Streamlit.
 - `starter/loader.py` — infrastructure: data loaders and `random_baseline`. No optimization logic.
 - `starter/app.py` — Streamlit dashboard; calls only `loader` and `student_core`.
 - `data/` — `config.json`, `scenarios.json` (5 benchmark scenarios), `students_seed42.csv`, `SHA256SUMS`. See `data/README.md`.
-- `scripts/generate_students.py` — deterministic data generator.
-- `experiments/` — `run_experiments.py` (weight sweep, SA budget/T0 sweep, multi-seed comparison, convergence) and `plot_results.py` (slide-ready charts). Uses the optional `history=`, `initial_temperature=`, `cooling_rate=` arguments of the core.
-- Known env issue: the pinned `numpy==1.26.4` has no Python 3.13 wheel; in the 3.13 venv it crashes on import, so plotting needs Python 3.11 or a newer numpy/matplotlib.
-- `tests/test_project_08_sanity.py` — data/fixture sanity tests.
+- `scripts/` — `generate_students.py` (deterministic data generator), `run_experiments.py` (weight sweep, SA budget/T0 sweep, multi-seed comparison, convergence), and `plot_results.py` (slide-ready charts). Uses the optional `history=`, `initial_temperature=`, `cooling_rate=` arguments of the core.
+- Note: `numpy==1.26.4` requires Python 3.11 (no prebuilt Python 3.13 wheel).
+- `tests/test_project_08_sanity.py` — data/fixture and core sanity tests (22 tests).
 - `PROJECT_OVERVIEW.md` — human-readable overview (Vietnamese), current status and known gaps.
-- `project-08-team-formation/` is a local virtualenv, not source. Never edit or search inside it.
 
 All student records are synthetic educational data.
 
 ## Setup commands
 
-- Create venv: `python -m venv .venv` (README targets Python 3.11; the existing local venv `project-08-team-formation/` is 3.13)
+- Create venv: `py -3.11 -m venv .venv` (or `python3.11 -m venv .venv`)
 - Activate (Windows): `.venv\Scripts\activate` — (macOS/Linux): `source .venv/bin/activate`
 - Install deps: `pip install -r requirements.txt`
 - Run app: `streamlit run starter/app.py`
-- Run experiments (pure Python, ~5 min, writes `experiments/results/*.json`): `python experiments/run_experiments.py --workers 8`
-- Plot experiment figures (needs working numpy/matplotlib, writes `experiments/figures/*.png`): `python experiments/plot_results.py`
+- Run experiments (pure Python, ~5 min, writes `scripts/results/*.json`): `python scripts/run_experiments.py --workers 8`
+- Plot experiment figures (writes `scripts/figures/*.png`): `python scripts/plot_results.py`
 - Regenerate committed data (byte-identical): `python scripts/generate_students.py --seed 42`
 - Regenerate checksums: `python scripts/generate_students.py --seed 42 --write-sha256sums`
 

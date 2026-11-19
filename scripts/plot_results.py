@@ -1,4 +1,4 @@
-"""Plot experiments/results/*.json into slide-ready PNGs in experiments/figures/.
+"""Plot scripts/results/*.json into slide-ready PNGs in scripts/figures/.
 
 Layout per figure: takeaway title on top, chart(s) on the left with the key
 points marked, a side panel with three headline numbers on the right, and the
