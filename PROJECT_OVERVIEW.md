@@ -18,7 +18,7 @@ Chia **60 sinh viên giả lập** (seed 42) thành các nhóm **3–4 người*
 
 Hàm mục tiêu (càng **nhỏ** càng tốt):
 
-$$J = w_1 \cdot \text{skill\_imbalance} + w_2 \cdot \text{schedule\_conflict} + w_3 \cdot \text{role\_imbalance} + w_4 \cdot \text{team\_size\_penalty}$$
+$$J = w_1 \cdot \text{SkillImbalance} + w_2 \cdot \text{ScheduleConflict} + w_3 \cdot \text{RoleImbalance} + w_4 \cdot \text{TeamSizePenalty}$$
 
 Đây là bài toán **tối ưu tổ hợp** — không gian trạng thái quá lớn để duyệt vét, nên dùng **tìm kiếm cục bộ (Local Search)**: Hill Climbing và Simulated Annealing. Trọng tâm học thuật là phân tích hiện tượng **kẹt ở cực tiểu địa phương** của Hill Climbing và cách Simulated Annealing thoát ra.
 
