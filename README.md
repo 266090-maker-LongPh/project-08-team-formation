@@ -9,7 +9,7 @@ An offline combinatorial Local Search system (Steepest-Descent Hill Climbing and
   - Trần Duy Thái — `2401040067`
   - Nguyễn Thành Nam — `2401040071`
 - **GitHub Repository**: https://github.com/haxvzje/project-08-team-formation
-- **Google Drive Submission Folder (>50 MB archive)**: https://drive.google.com/drive/folders/1YSUb_51dG3djSMLH28gXLcGMoUn1YPpf?usp=drive_link
+- **Google Drive Backup Link**: https://drive.google.com/drive/folders/1YSUb_51dG3djSMLH28gXLcGMoUn1YPpf?usp=drive_link
 - **Runtime Mode**: **100% Offline** (pure Python 3.11 standard-library optimization core; no third-party optimization solvers and no LLM API calls)
 
 ---
@@ -132,7 +132,7 @@ $$J = w_1 \cdot \text{SkillImbalance} + w_2 \cdot \text{ScheduleConflict} + w_3 
     └── 61FIT3AIN-TUT01_G06_P08_report.docx
 ```
 
-> **Note on Archive Size (>50 MB):** Because `slides/61FIT3AIN-TUT01_G06_P08_midterm_slides.pdf` is ~62.2 MB, the full `61FIT3AIN-TUT01_G06_P08.zip` archive exceeds 50 MB and is hosted on Google Drive with lecturer view access at:
+> **Submission Archive Note:** The complete `61FIT3AIN-TUT01_G06_P08.zip` archive (`slides/`, `code/`, `report/`) is ~8.5 MB (well under the 50 MB direct-upload limit) and can be uploaded directly to Google Classroom, with a backup mirror hosted on Google Drive (lecturer view access enabled):
 > https://drive.google.com/drive/folders/1YSUb_51dG3djSMLH28gXLcGMoUn1YPpf?usp=drive_link
 
 ---
