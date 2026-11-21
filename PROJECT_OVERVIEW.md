@@ -169,7 +169,7 @@ Nhận xét: trên dữ liệu đầy đủ, SA với 1000 bước **tệ hơn**
 | `simulated_annealing` (Metropolis + làm nguội hình học) | ✅ Đã cài đặt |
 | Demo HC kẹt / SA thoát trên fixture | ✅ Có test tự động và biểu đồ hội tụ (`scripts/`) |
 | Thí nghiệm đánh đổi trọng số (`P08-WEIGHT-TRADEOFF`) | ✅ Quét liên tục w1–w3, nhiều seed (`scripts/`) |
-| Slide `presentation.pdf` | ✅ Đã xuất PDF (`slides/[PREFIX]_midterm_slides.pdf`) |
+| Slide `presentation.pdf` | ✅ Đã xuất PDF (`slides/61FIT3AIN-TUT01_G06_P08_midterm_slides.pdf`) |
 
 ### Cuối kỳ — AI Product (50%)
 
@@ -180,7 +180,7 @@ Nhận xét: trên dữ liệu đầy đủ, SA với 1000 bước **tệ hơn**
 | Upload cohort tùy chỉnh | ❌ Chưa có |
 | Biểu đồ radar/bar kỹ năng, ma trận lịch rảnh | ❌ Chưa có |
 | Đường hội tụ J theo vòng lặp | ⚠️ Thuật toán đã ghi lịch sử J (`history=`), có biểu đồ tĩnh; chưa hiển thị trong app |
-| Báo cáo IEEE `report.docx` | ✅ Đã hoàn thiện (`report/[PREFIX]_report.docx`) |
+| Báo cáo IEEE `report.docx` | ✅ Đã hoàn thiện (`report/61FIT3AIN-TUT01_G06_P08_report.docx`) |
 
 ---
 
