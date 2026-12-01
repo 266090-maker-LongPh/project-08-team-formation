@@ -7,7 +7,7 @@ never typed in.
 
 Colors match the presentation deck (purple/blue night theme) and were checked
 for colour-blind separation and contrast on the white chart surface.
-Requires matplotlib + numpy (see AGENTS.md for the Python 3.13 numpy caveat).
+Requires matplotlib + numpy (Python 3.11; see README.md for setup details).
 """
 
 from __future__ import annotations

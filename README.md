@@ -8,7 +8,7 @@ An offline combinatorial Local Search system (Steepest-Descent Hill Climbing and
   - Phạm Hoàng Long — `2401040076`
   - Trần Duy Thái — `2401040067`
   - Nguyễn Thành Nam — `2401040071`
-- **GitHub Repository**: https://github.com/haxvzje/project-08-team-formation
+- **GitHub Repository**: https://github.com/266090-maker-LongPh/project-08-team-formation
 - **Google Drive Backup Link**: https://drive.google.com/drive/folders/1YSUb_51dG3djSMLH28gXLcGMoUn1YPpf?usp=drive_link
 - **Runtime Mode**: **100% Offline** (pure Python 3.11 standard-library optimization core; no third-party optimization solvers and no LLM API calls)
 
